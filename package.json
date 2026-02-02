@@ -1,0 +1,20 @@
+{
+  "name": "instant-component-lib",
+  "version": "0.1.0",
+  "description": "Generate production-ready React component libraries in 60 seconds",
+  "bin": {
+    "instant-component-lib": "./bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["react", "component-library", "cli", "storybook", "typescript"],
+  "author": "Glitch",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "prompts": "^2.4.2",
+    "chalk": "^5.3.0"
+  }
+}
